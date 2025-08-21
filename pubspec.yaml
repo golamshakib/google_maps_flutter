@@ -38,12 +38,14 @@ dependencies:
   url_launcher: ^6.1.12
   google_fonts: ^6.2.1
   shared_preferences: ^2.3.2
+
   # Icons
   cupertino_icons: ^1.0.8
   # State Management
   get: ^4.6.6
   #secret_protection
   flutter_dotenv: ^5.2.1
+google_maps_flutter: ^2.5.0
 
 dev_dependencies:
   flutter_test:
