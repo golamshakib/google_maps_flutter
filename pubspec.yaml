@@ -45,7 +45,7 @@ dependencies:
   get: ^4.6.6
   #secret_protection
   flutter_dotenv: ^5.2.1
-google_maps_flutter: ^2.5.0
+  google_maps_flutter: ^2.5.0
 
 dev_dependencies:
   flutter_test:
